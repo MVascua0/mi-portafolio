@@ -1,0 +1,95 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: 'Arial', sans-serif;
+  background: #a79cc9;
+  color: #333;
+  line-height: 1.6;
+  padding: 40px;
+}
+
+/* HEADER */
+header {
+  background: #a79cc9;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 3rem;
+  color: #f5f1eb;
+}
+
+/* NAV */
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+}
+
+nav a {
+  text-decoration: none;
+  color: #f5f1eb;
+  font-weight: bold;
+}
+
+/* SECCIONES COMO TARJETAS */
+section {
+  background: #f5f1eb;
+  margin: 30px auto;
+  padding: 30px;
+  border-radius: 20px;
+  max-width: 900px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* TITULOS */
+h2 {
+  margin-bottom: 15px;
+  color: #2C2C2C;
+}
+
+/* LISTAS */
+ul, ol {
+  margin-left: 20px;
+}
+
+/* FORM */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, textarea {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+}
+
+/* BOTON */
+button {
+  background: #a79cc9;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #8c82b8;
+}
+
+/* IMAGEN LOGO */
+img {
+  display: block;
+  margin: 20px auto;
+}
